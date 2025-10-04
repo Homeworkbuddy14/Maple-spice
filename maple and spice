@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Maple & Spice</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Comfortaa&display=swap');
+
+    body {
+      margin: 0;
+      background-color: #D95D39; /* Burnt orange */
+      color: #F9F2E7; /* Soft cream */
+      font-family: 'Comfortaa', cursive, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      text-align: center;
+      position: relative;
+      padding-top: 40px; /* space for top border */
+      padding-bottom: 40px; /* space for bottom border */
+    }
+
+    /* Top border */
+    body::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 40px; /* height of border image */
+      background: url('border-top.png') repeat-x;
+      background-size: auto 40px;
+      z-index: 10;
+    }
+
+    /* Bottom border */
+    body::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 40px; /* height of border image */
+      background: url('border-bottom.png') repeat-x;
+      background-size: auto 40px;
+      z-index: 10;
+    }
+
+    main {
+      max-width: 600px;
+      padding: 20px;
+      background: rgba(249, 242, 231, 0.15); /* subtle light overlay for readability */
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    h1 {
+      margin-top: 0;
+      font-size: 2.8rem;
+      margin-bottom: 0.2em;
+    }
+
+    p {
+      font-size: 1.1rem;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>🍁 Welcome to Maple & Spice!</h1>
+    <p>
+      Meet Chestnut the red squirrel 🐿️, your cozy study companion. Here you'll find helpful tips for Math, Science, and English, a calming focus timer with lo-fi rain and music, and warm burnt-orange vibes to make your study time peaceful, comfy, and a little bit magical.
+    </p>
+  </main>
+</body>
+</html>
